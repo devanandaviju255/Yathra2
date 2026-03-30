@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Yathra - Smart Commuting",
+  "description": "A smart travel assistant for seamless commuting, featuring real-time bus routes, interactive maps, and local data persistence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
